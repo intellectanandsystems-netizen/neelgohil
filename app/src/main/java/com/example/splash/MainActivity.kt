@@ -1,5 +1,6 @@
 package com.example.splash
 
+import android.content.Intent
 import android.os.Bundle
 import android.widget.Button
 import android.widget.Toast
@@ -15,6 +16,8 @@ class MainActivity : AppCompatActivity() {
         val exploreButton = findViewById<Button>(R.id.btnExplore)
 
         donateButton.setOnClickListener {
+            val intent = Intent(this, CustomerActivity::class.java)
+            startActivity(intent)
             Toast.makeText(
                 this,
                 "Donate Food selected 💚",
@@ -23,6 +26,8 @@ class MainActivity : AppCompatActivity() {
         }
 
         exploreButton.setOnClickListener {
+            val intent = Intent(this, CustomerActivity::class.java)
+            startActivity(intent)
             Toast.makeText(
                 this,
                 "Explore Food selected 🥗",

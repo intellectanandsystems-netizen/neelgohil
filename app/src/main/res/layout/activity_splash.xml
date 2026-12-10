@@ -3,7 +3,7 @@
     xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="#F0F8F1">
+    android:background="@color/accent_mint_light">
 
     <LinearLayout
         android:layout_width="match_parent"
@@ -11,12 +11,12 @@
         android:layout_centerInParent="true"
         android:gravity="center"
         android:orientation="vertical"
-        android:padding="24dp">
+        android:padding="28dp">
 
         <ImageView
             android:id="@+id/imgLogo"
-            android:layout_width="155dp"
-            android:layout_height="155dp"
+            android:layout_width="165dp"
+            android:layout_height="165dp"
             android:src="@drawable/sharebite_logo"
             android:scaleType="fitCenter"
             android:contentDescription="ShareBite logo"/>
@@ -25,25 +25,27 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:text="Sharing food, spreading smiles ♡"
-            android:textSize="16sp"
-            android:textColor="#27845D"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="@color/primary_green"
             android:gravity="center"
-            android:layout_marginTop="16dp"/>
+            android:letterSpacing="0.02"
+            android:layout_marginTop="20dp"/>
 
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:text="Good food deserves another chance."
             android:textSize="14sp"
-            android:textColor="#668875"
+            android:textColor="@color/text_medium"
             android:layout_marginTop="8dp"
             android:gravity="center"/>
 
         <ProgressBar
-            android:layout_width="32dp"
-            android:layout_height="32dp"
-            android:layout_marginTop="45dp"
-            android:indeterminateTint="#399B68"/>
+            android:layout_width="34dp"
+            android:layout_height="34dp"
+            android:layout_marginTop="48dp"
+            android:indeterminateTint="@color/primary_green_light"/>
 
     </LinearLayout>
 
@@ -52,10 +54,11 @@
         android:layout_height="wrap_content"
         android:layout_alignParentBottom="true"
         android:layout_centerHorizontal="true"
-        android:layout_marginBottom="30dp"
+        android:layout_marginBottom="32dp"
         android:text="MADE WITH CARE ♡"
-        android:textSize="11sp"
-        android:textColor="#83A58C"
-        android:letterSpacing="0.12"/>
+        android:textSize="12sp"
+        android:textStyle="bold"
+        android:textColor="@color/text_light"
+        android:letterSpacing="0.14"/>
 
 </RelativeLayout>

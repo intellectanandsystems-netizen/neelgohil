@@ -1,9 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <ScrollView
     xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="#F3F9F3"
+    android:background="@color/bg_light"
     android:fillViewport="true">
 
     <LinearLayout
@@ -12,137 +13,183 @@
         android:orientation="vertical"
         android:padding="20dp">
 
-        <!-- App Header -->
-        <TextView
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="ShareBite ♡"
-            android:textSize="28sp"
-            android:textStyle="bold"
-            android:textColor="#287A50"/>
-
-        <TextView
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="Good food deserves another chance."
-            android:textSize="13sp"
-            android:textColor="#668875"
-            android:layout_marginTop="5dp"/>
-
-        <!-- Welcome Section -->
-        <LinearLayout
+        <!-- App Header Card -->
+        <com.google.android.material.card.MaterialCardView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:orientation="vertical"
-            android:background="#DDF1E2"
-            android:padding="22dp"
-            android:layout_marginTop="25dp">
+            app:cardCornerRadius="16dp"
+            app:cardElevation="0dp"
+            app:strokeWidth="1dp"
+            app:strokeColor="@color/card_stroke"
+            app:cardBackgroundColor="@color/white">
 
-            <TextView
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="Hello, Food Saver! 🌿"
-                android:textSize="22sp"
-                android:textStyle="bold"
-                android:textColor="#286D49"/>
-
-            <TextView
+            <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:text="Small acts of sharing can make a big difference."
-                android:textSize="14sp"
-                android:textColor="#52745D"
-                android:layout_marginTop="10dp"/>
+                android:orientation="vertical"
+                android:padding="20dp">
 
-        </LinearLayout>
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="ShareBite ♡"
+                    android:textSize="28sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/primary_green"
+                    android:letterSpacing="0.02"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Good food deserves another chance."
+                    android:textSize="14sp"
+                    android:textColor="@color/text_medium"
+                    android:layout_marginTop="4dp"/>
+
+            </LinearLayout>
+
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- Welcome Banner Card -->
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            app:cardCornerRadius="16dp"
+            app:cardElevation="2dp"
+            app:cardBackgroundColor="@color/accent_mint">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="22dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Hello, Food Saver! 🌿"
+                    android:textSize="22sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/text_dark"/>
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Small acts of sharing can make a big difference."
+                    android:textSize="14sp"
+                    android:textColor="@color/text_medium"
+                    android:layout_marginTop="8dp"/>
+
+            </LinearLayout>
+
+        </com.google.android.material.card.MaterialCardView>
 
         <!-- Section Title -->
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:text="What would you like to do?"
-            android:textSize="19sp"
+            android:textSize="18sp"
             android:textStyle="bold"
-            android:textColor="#35594A"
-            android:layout_marginTop="28dp"/>
+            android:textColor="@color/text_dark"
+            android:layout_marginTop="24dp"/>
 
-        <!-- Donate Food -->
-        <Button
+        <!-- Donate Food Button -->
+        <com.google.android.material.button.MaterialButton
             android:id="@+id/btnDonate"
             android:layout_width="match_parent"
-            android:layout_height="58dp"
+            android:layout_height="60dp"
             android:text="♡  Donate Surplus Food"
             android:textSize="16sp"
-            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:textColor="@color/white"
             android:textAllCaps="false"
-            android:backgroundTint="#27845D"
-            android:layout_marginTop="18dp"/>
+            app:backgroundTint="@color/primary_green"
+            app:cornerRadius="14dp"
+            android:layout_marginTop="14dp"/>
 
-        <!-- Explore Food -->
-        <Button
+        <!-- Explore Food Button -->
+        <com.google.android.material.button.MaterialButton
             android:id="@+id/btnExplore"
+            style="@style/Widget.Material3.Button.OutlinedButton"
             android:layout_width="match_parent"
-            android:layout_height="58dp"
-            android:text="⌕  Explore Available Food"
+            android:layout_height="60dp"
+            android:text="⌕  Explore Customer Directory"
             android:textSize="16sp"
-            android:textColor="#27845D"
+            android:textStyle="bold"
+            android:textColor="@color/primary_green"
             android:textAllCaps="false"
-            android:backgroundTint="#DDF1E2"
-            android:layout_marginTop="12dp"/>
+            app:strokeColor="@color/primary_green"
+            app:strokeWidth="1.5dp"
+            app:cornerRadius="14dp"
+            android:layout_marginTop="10dp"/>
 
-        <!-- Available Food Section -->
+        <!-- Available Food Section Title -->
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:text="Available Food 🍃"
             android:textSize="20sp"
             android:textStyle="bold"
-            android:textColor="#35594A"
-            android:layout_marginTop="30dp"/>
+            android:textColor="@color/text_dark"
+            android:layout_marginTop="28dp"/>
 
-        <!-- Food Card -->
-        <LinearLayout
+        <!-- Available Food Card -->
+        <com.google.android.material.card.MaterialCardView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:orientation="vertical"
-            android:background="#FFFFFF"
-            android:padding="18dp"
-            android:layout_marginTop="15dp">
+            android:layout_marginTop="14dp"
+            app:cardCornerRadius="16dp"
+            app:cardElevation="2dp"
+            app:strokeWidth="1dp"
+            app:strokeColor="@color/card_stroke"
+            app:cardBackgroundColor="@color/white">
 
-            <TextView
-                android:layout_width="wrap_content"
+            <LinearLayout
+                android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:text="🥗  Fresh Vegetable Meals"
-                android:textSize="17sp"
-                android:textStyle="bold"
-                android:textColor="#35594A"/>
+                android:orientation="vertical"
+                android:padding="20dp">
 
-            <TextView
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="Quantity: 10 meal portions"
-                android:textSize="14sp"
-                android:textColor="#668875"
-                android:layout_marginTop="10dp"/>
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="🥗  Fresh Vegetable Meals"
+                    android:textSize="18sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/text_dark"/>
 
-            <TextView
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="Status: Available for collection"
-                android:textSize="13sp"
-                android:textColor="#27845D"
-                android:layout_marginTop="6dp"/>
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Quantity: 10 meal portions"
+                    android:textSize="14sp"
+                    android:textColor="@color/text_medium"
+                    android:layout_marginTop="8dp"/>
 
-        </LinearLayout>
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Status: Available for collection"
+                    android:textSize="13sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/primary_green_light"
+                    android:layout_marginTop="6dp"/>
 
+            </LinearLayout>
+
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- Footer -->
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:text="Together, let's make every meal count. 💚"
             android:textSize="14sp"
-            android:textColor="#668875"
+            android:textColor="@color/text_light"
             android:gravity="center"
-            android:layout_marginTop="30dp"
+            android:layout_marginTop="28dp"
             android:layout_marginBottom="20dp"/>
 
     </LinearLayout>
