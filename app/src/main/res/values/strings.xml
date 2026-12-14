@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Login Attempts</string>
+    <string name="welcome_back">Welcome Back</string>
+    <string name="sign_in_subtitle">Sign in to your account</string>
+    <string name="username_hint">Username</string>
+    <string name="password_hint">Password</string>
+    <string name="sign_in">Sign In</string>
+    <string name="attempts_left">Attempts remaining: %1$d</string>
+    <string name="all_attempts_completed">All login attempts completed</string>
+    <string name="welcome_home">Welcome Home!</string>
+    <string name="logged_in_as_admin">Logged in as Admin</string>
+    <string name="session_active">Your session is active.</string>
+    <string name="logged_in_status">You are successfully logged in.</string>
+    <string name="logout">Sign Out</string>
+</resources>
