@@ -17,6 +17,7 @@ class MainActivity : AppCompatActivity() {
     private lateinit var ed2: EditText
     private lateinit var btn1: Button
     private lateinit var txtAttempts: TextView
+    private lateinit var btnGoToRegister: TextView
     private var cnt = 0
 
     private lateinit var sp: SharedPreferences
@@ -43,6 +44,7 @@ class MainActivity : AppCompatActivity() {
         ed2 = findViewById(R.id.ed2)
         btn1 = findViewById(R.id.btn1)
         txtAttempts = findViewById(R.id.txtAttempts)
+        btnGoToRegister = findViewById(R.id.btnGoToRegister)
 
         updateAttemptsText()
 
@@ -96,6 +98,11 @@ class MainActivity : AppCompatActivity() {
                     ).show()
                 }
             }
+        }
+
+        btnGoToRegister.setOnClickListener {
+            val intent = Intent(this@MainActivity, RegistrationActivity::class.java)
+            startActivity(intent)
         }
     }
 

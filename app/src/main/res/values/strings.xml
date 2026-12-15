@@ -5,6 +5,7 @@
     <string name="username_hint">Username</string>
     <string name="password_hint">Password</string>
     <string name="sign_in">Sign In</string>
+    <string name="dont_have_account">Don\'t have an account? Register here</string>
     <string name="attempts_left">Attempts remaining: %1$d</string>
     <string name="all_attempts_completed">All login attempts completed</string>
     <string name="welcome_home">Welcome Home!</string>
@@ -12,4 +13,24 @@
     <string name="session_active">Your session is active.</string>
     <string name="logged_in_status">You are successfully logged in.</string>
     <string name="logout">Sign Out</string>
+    <string name="visit_website">Visit Official Website</string>
+    <string name="app_url">https://example.com</string>
+    <string name="terms_url">https://example.com/terms</string>
+    <string name="view_terms_conditions">View Terms &amp; Conditions</string>
+
+    <!-- Registration -->
+    <string name="create_account">Create Account</string>
+    <string name="registration_form">Registration Form</string>
+    <string name="full_name_hint">Full Name</string>
+    <string name="email_hint">Email Address</string>
+    <string name="mobile_hint">Mobile Number</string>
+    <string name="confirm_password_hint">Confirm Password</string>
+    <string name="gender_label">Gender</string>
+    <string name="gender_male">Male</string>
+    <string name="gender_female">Female</string>
+    <string name="gender_other">Other</string>
+    <string name="select_course_label">Select Course</string>
+    <string name="terms_agree">I agree to the Terms and Conditions</string>
+    <string name="register_btn">REGISTER</string>
+    <string name="clear_form_btn">CLEAR FORM</string>
 </resources>
