@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
+<<<<<<< HEAD
   <component name="DeviceStreaming">
     <option name="deviceSelectionList">
       <list>
@@ -1606,5 +1607,13 @@
         </PersistentDeviceSelectionData>
       </list>
     </option>
+=======
+  <component name="ExternalStorageConfigurationManager" enabled="true" />
+  <component name="ProjectRootManager" version="2" languageLevel="JDK_1_7">
+    <output url="file://$PROJECT_DIR$/build/classes" />
+  </component>
+  <component name="ProjectType">
+    <option name="id" value="Android" />
+>>>>>>> 0dfe0fd9ad36dbf71b66a0f06ccc2fe79999cbce
   </component>
 </project>
