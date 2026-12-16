@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.CampusConnect" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/primary_blue</item>
+        <item name="colorPrimaryVariant">@color/primary_dark_blue</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/accent_blue</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="android:statusBarColor">@color/primary_dark_blue</item>
+        <item name="android:windowBackground">@color/bg_light_grey</item>
+    </style>
+
+    <style name="Theme.CampusConnect" parent="Base.Theme.CampusConnect" />
+
+    <!-- Fullscreen Splash Theme -->
+    <style name="Theme.CampusConnect.Splash" parent="Theme.CampusConnect">
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:statusBarColor">@color/primary_dark_blue</item>
+    </style>
+</resources>
