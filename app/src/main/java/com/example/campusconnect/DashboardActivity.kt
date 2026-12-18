@@ -17,6 +17,10 @@ class DashboardActivity : AppCompatActivity() {
     private lateinit var cardAssignments: MaterialCardView
     private lateinit var cardExams: MaterialCardView
     private lateinit var cardResults: MaterialCardView
+    private lateinit var cardFees: MaterialCardView
+    private lateinit var cardNotice: MaterialCardView
+    private lateinit var cardFeedback: MaterialCardView
+    private lateinit var cardSettings: MaterialCardView
     private lateinit var btnLogout: MaterialButton
 
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -30,6 +34,10 @@ class DashboardActivity : AppCompatActivity() {
         cardAssignments = findViewById(R.id.cardAssignments)
         cardExams = findViewById(R.id.cardExams)
         cardResults = findViewById(R.id.cardResults)
+        cardFees = findViewById(R.id.cardFees)
+        cardNotice = findViewById(R.id.cardNotice)
+        cardFeedback = findViewById(R.id.cardFeedback)
+        cardSettings = findViewById(R.id.cardSettings)
         btnLogout = findViewById(R.id.btnLogout)
 
         val userEmail = intent.getStringExtra("USER_EMAIL")
@@ -47,38 +55,51 @@ class DashboardActivity : AppCompatActivity() {
 
     private fun setupClickListeners() {
         cardProfile.setOnClickListener {
-            showFeatureToast("Profile")
+            startActivity(Intent(this, ProfileActivity::class.java))
         }
 
         cardAttendance.setOnClickListener {
-            showFeatureToast("Attendance")
+            startActivity(Intent(this, AttendanceActivity::class.java))
         }
 
         cardTimetable.setOnClickListener {
-            showFeatureToast("Timetable")
+            startActivity(Intent(this, TimetableActivity::class.java))
         }
 
         cardAssignments.setOnClickListener {
-            showFeatureToast("Assignments")
+            startActivity(Intent(this, AssignmentActivity::class.java))
         }
 
         cardExams.setOnClickListener {
-            showFeatureToast("Examinations")
+            startActivity(Intent(this, ExaminationActivity::class.java))
         }
 
         cardResults.setOnClickListener {
-            showFeatureToast("Results")
+            startActivity(Intent(this, ResultActivity::class.java))
+        }
+
+        cardFees.setOnClickListener {
+            startActivity(Intent(this, FeesActivity::class.java))
+        }
+
+        cardNotice.setOnClickListener {
+            startActivity(Intent(this, NoticeActivity::class.java))
+        }
+
+        cardFeedback.setOnClickListener {
+            startActivity(Intent(this, FeedbackActivity::class.java))
+        }
+
+        cardSettings.setOnClickListener {
+            startActivity(Intent(this, SettingsActivity::class.java))
         }
 
         btnLogout.setOnClickListener {
             Toast.makeText(this, "Logged out successfully", Toast.LENGTH_SHORT).show()
             val intent = Intent(this, LoginActivity::class.java)
+            intent.flags = Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_CLEAR_TASK
             startActivity(intent)
             finish()
         }
-    }
-
-    private fun showFeatureToast(featureName: String) {
-        Toast.makeText(this, "$featureName section selected", Toast.LENGTH_SHORT).show()
     }
 }

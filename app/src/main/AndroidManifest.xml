@@ -12,7 +12,7 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.CampusConnect">
 
-        <!-- Splash Activity (Launcher) -->
+        <!-- 1. Splash Activity (Launcher) -->
         <activity
             android:name=".SplashActivity"
             android:exported="true"
@@ -24,25 +24,80 @@
             </intent-filter>
         </activity>
 
-        <!-- Login Activity -->
+        <!-- 2. Login Activity -->
         <activity
             android:name=".LoginActivity"
             android:exported="false"
             android:windowSoftInputMode="adjustResize" />
 
-        <!-- Registration Activity -->
+        <!-- 3. Registration Activity -->
         <activity
             android:name=".RegistrationActivity"
             android:exported="false"
             android:windowSoftInputMode="adjustResize" />
 
-        <!-- Dashboard Activity -->
+        <!-- 4. Dashboard Activity -->
         <activity
             android:name=".DashboardActivity"
             android:exported="false"
             android:windowSoftInputMode="adjustResize" />
 
-        <!-- MainActivity -->
+        <!-- 5. Profile Activity -->
+        <activity
+            android:name=".ProfileActivity"
+            android:exported="false" />
+
+        <!-- 6. Attendance Activity -->
+        <activity
+            android:name=".AttendanceActivity"
+            android:exported="false" />
+
+        <!-- 7. Timetable Activity -->
+        <activity
+            android:name=".TimetableActivity"
+            android:exported="false" />
+
+        <!-- 8. Assignment Activity -->
+        <activity
+            android:name=".AssignmentActivity"
+            android:exported="false" />
+
+        <!-- 9. Assignment Submission Activity -->
+        <activity
+            android:name=".AssignmentSubmissionActivity"
+            android:exported="false" />
+
+        <!-- 10. Examination Activity -->
+        <activity
+            android:name=".ExaminationActivity"
+            android:exported="false" />
+
+        <!-- 11. Result Activity -->
+        <activity
+            android:name=".ResultActivity"
+            android:exported="false" />
+
+        <!-- 12. Fees Activity -->
+        <activity
+            android:name=".FeesActivity"
+            android:exported="false" />
+
+        <!-- 13. Notice Activity -->
+        <activity
+            android:name=".NoticeActivity"
+            android:exported="false" />
+
+        <!-- 14. Feedback Activity -->
+        <activity
+            android:name=".FeedbackActivity"
+            android:exported="false" />
+
+        <!-- 15. Settings Activity -->
+        <activity
+            android:name=".SettingsActivity"
+            android:exported="false" />
+
+        <!-- Default MainActivity -->
         <activity
             android:name=".MainActivity"
             android:exported="false" />
